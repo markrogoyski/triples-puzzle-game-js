@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Triples! Puzzle Game</title>
+    <meta name="description" content="A browser-based pattern-matching card game. Find all the triples among 12 cards where each feature is either all the same or all different.">
+    <meta name="theme-color" content="#007bff">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode"></button>
+        <header>
+            <h1>Triples! Puzzle Game</h1>
+            <div class="timer">Time: <span id="timer-display">00:00</span></div>
+        </header>
+        
+        <main class="game-layout">
+            <div class="cards-section">
+                <div class="cards-grid" id="cards-grid">
+                    <!-- 12 cards will be generated here -->
+                </div>
+                <div class="toast" id="game-toast" role="status" aria-live="polite" aria-atomic="true" hidden></div>
+            </div>
+            
+            <div class="triples-section">
+                <h2>Triples Found:</h2>
+                <div class="triples-table" id="triples-table">
+                    <!-- 6 triples will be generated here -->
+                </div>
+                <button class="give-up-button" id="give-up-button">Give Up</button>
+                <button class="new-game-button" id="new-game-button" style="display: none;">New Game</button>
+            </div>
+        </main>
+        
+        <dialog class="game-complete" id="game-complete">
+            <h2>Congratulations!</h2>
+            <p><span id="completion-text">You found all 6 triples in</span><span id="final-time"></span>!</p>
+            <button id="new-game-complete-button">New Game</button>
+        </dialog>
+        
+    </div>
+    
+    <script src="../src/script.js"></script>
+</body>
+</html>

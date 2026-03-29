@@ -1,0 +1,21 @@
+{
+  "name": "triples-game",
+  "version": "1.0.0",
+  "description": "Browser-based pattern-matching card game",
+  "main": "src/script.js",
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "eslint src/script.js",
+    "check": "npm run lint && npm run test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs",
+  "devDependencies": {
+    "eslint": "^10.1.0",
+    "jsdom": "^29.0.1",
+    "vitest": "^4.1.2"
+  }
+}
